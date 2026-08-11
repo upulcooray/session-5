@@ -1,0 +1,170 @@
+[
+  {
+    "objectID": "summary.html",
+    "href": "summary.html",
+    "title": "Session 5 summary",
+    "section": "",
+    "text": "Health and disease are shaped by individual characteristics and the contexts people share.\nClustering means that people from the same group tend to be more alike than people from different groups.\nIndividual, ecological, and contextual effects answer different questions. A conclusion must match the level at which its variables were measured.\nA group-level association cannot be transferred automatically to individuals. This is the ecological fallacy, but it is not a reason to dismiss genuine population-level effects.\nICC and MOR describe between-cluster variation. They do not identify its cause.\nMultilevel models represent hierarchical data and allow individual and area variables to be considered together."
+  },
+  {
+    "objectID": "summary.html#key-conclusions",
+    "href": "summary.html#key-conclusions",
+    "title": "Session 5 summary",
+    "section": "",
+    "text": "Health and disease are shaped by individual characteristics and the contexts people share.\nClustering means that people from the same group tend to be more alike than people from different groups.\nIndividual, ecological, and contextual effects answer different questions. A conclusion must match the level at which its variables were measured.\nA group-level association cannot be transferred automatically to individuals. This is the ecological fallacy, but it is not a reason to dismiss genuine population-level effects.\nICC and MOR describe between-cluster variation. They do not identify its cause.\nMultilevel models represent hierarchical data and allow individual and area variables to be considered together."
+  },
+  {
+    "objectID": "summary.html#interpretation-guide",
+    "href": "summary.html#interpretation-guide",
+    "title": "Session 5 summary",
+    "section": "Interpretation guide",
+    "text": "Interpretation guide\n\n\n\n\n\n\n\n\nIf you see…\nAsk…\nInterpret cautiously as…\n\n\n\n\nA group average or rate\nIs the conclusion also about groups?\nAn ecological association\n\n\nA group exposure with an individual outcome\nWere individual confounders considered?\nA possible contextual association\n\n\nICC above 0\nHow much variation lies between clusters?\nEvidence of clustering, not its explanation\n\n\nMOR above 1\nHow large is the typical between-cluster contrast?\nResidual cluster variation on the odds-ratio scale\n\n\nA multilevel model\nWhich variables belong to each level?\nA model that represents hierarchy, not an automatic cure for bias\n\n\n\n\n\n\n\n\n\nInterpretation checklist\n\n\n\nFor any clustered study, write down four things before interpreting the model: the individual unit, the cluster, the level of each exposure, and the level at which the conclusion will apply."
+  },
+  {
+    "objectID": "summary.html#scope-of-source-material",
+    "href": "summary.html#scope-of-source-material",
+    "title": "Session 5 summary",
+    "section": "Scope of source material",
+    "text": "Scope of source material\nThis session is a concise adaptation of the supplied ecological-studies material. The distinctions between individual, ecological, and contextual effects follow Morgenstern (Morgenstern 2008)."
+  },
+  {
+    "objectID": "activity-3.html",
+    "href": "activity-3.html",
+    "title": "Activity 3: Measures of variation: ICC and MOR",
+    "section": "",
+    "text": "Learning question: How much does cluster membership contribute to variation in the outcome?\nClustering involves two kinds of variation: people differ within areas, and areas differ from one another. ICC and MOR summarise the second pattern in different ways."
+  },
+  {
+    "objectID": "activity-3.html#comparison-of-icc-and-mor",
+    "href": "activity-3.html#comparison-of-icc-and-mor",
+    "title": "Activity 3: Measures of variation: ICC and MOR",
+    "section": "Comparison of ICC and MOR",
+    "text": "Comparison of ICC and MOR\n\n\n\n\n\n\n\n\nMeasure\nScale\nPlain-language question\n\n\n\n\nICC\nProportion of total variation\nHow much of the variation lies between clusters?\n\n\nMOR\nOdds-ratio scale\nHow large is the typical contrast between lower-risk and higher-risk clusters?\n\n\n\n\n\n\n\n\n\nDo not overinterpret\n\n\n\nNeither measure tells you why clusters differ. A non-zero ICC or an MOR above 1 is compatible with contextual causes, compositional differences between people, or both. Specific individual-level and area-level variables are needed to investigate those explanations."
+  },
+  {
+    "objectID": "activity-3.html#knowledge-check",
+    "href": "activity-3.html#knowledge-check",
+    "title": "Activity 3: Measures of variation: ICC and MOR",
+    "section": "Knowledge check",
+    "text": "Knowledge check\nAfter adding measured individual characteristics to a model, the MOR remains clearly above 1. What can you say?\n\n\nShow the answer\n\nThere is residual variation between clusters on the odds-ratio scale. You cannot conclude from the MOR alone which contextual factor causes that variation.\n\n\nContinue to Activity 4: Multilevel models for clustered data →"
+  },
+  {
+    "objectID": "activity-1.html",
+    "href": "activity-1.html",
+    "title": "Activity 1: Introduction to multilevel thinking",
+    "section": "",
+    "text": "Learning question: Why might people from the same school, neighbourhood, or region have more similar outcomes?"
+  },
+  {
+    "objectID": "activity-1.html#individual-and-population-levels",
+    "href": "activity-1.html#individual-and-population-levels",
+    "title": "Activity 1: Introduction to multilevel thinking",
+    "section": "Individual and population levels",
+    "text": "Individual and population levels\nAn individual outcome is not necessarily explained by individual characteristics alone. People share services, policies, physical environments, social conditions, and other features of place. Multilevel analysis integrates individual and contextual factors measured at different levels (Morgenstern 2008).\n\n  \n    Individual level\n    Characteristics that differ between people, such as individual income.\n  \n  \n    Contextual level\n    Characteristics shared by a group or area, such as neighbourhood poverty.\n  \n  \n    Individual outcome\n    The health state or outcome recorded for each person."
+  },
+  {
+    "objectID": "activity-1.html#clustered-observations",
+    "href": "activity-1.html#clustered-observations",
+    "title": "Activity 1: Introduction to multilevel thinking",
+    "section": "Clustered observations",
+    "text": "Clustered observations\nClustering means that outcomes from people in the same group tend to resemble one another more than outcomes from people in different groups.\n\n\n  Weak clustering\n  \n    ● ○ ● ○○ ● ○ ●● ○ ○ ●\n  \n  Most areas contain a similar mixture.\n\n\n  Stronger clustering\n  \n    ● ● ● ○● ● ● ●○ ○ ○ ●\n  \n  Outcomes are more alike within areas and differ more between areas.\n\n\nClustering is not itself an explanation. It is a pattern that asks for an explanation. Shared context may matter, but groups may also differ because different kinds of people live or study in them.\n\n\n\n\n\n\nThe multilevel question\n\n\n\nHow much of the observed pattern reflects the characteristics of the people in each group, and how much reflects the context those people share?"
+  },
+  {
+    "objectID": "activity-1.html#knowledge-check",
+    "href": "activity-1.html#knowledge-check",
+    "title": "Activity 1: Introduction to multilevel thinking",
+    "section": "Knowledge check",
+    "text": "Knowledge check\nTwo pupils attend the same school. Name one characteristic that may differ between them and one feature they share because they attend the same school.\n\n\nShow a possible answer\n\nTheir home circumstances may differ. They share features of the school, such as its policies, resources, and local setting.\n\n\nContinue to Activity 2: Individual and ecological measures →"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Session 5: Understanding Population and Contextual Variation",
+    "section": "",
+    "text": "People live in households, attend schools, and live in neighbourhoods and regions. Their outcomes may therefore reflect both their own characteristics and the contexts they share. This session introduces how to keep those levels distinct and how multilevel analysis brings them together (Morgenstern 2008)."
+  },
+  {
+    "objectID": "index.html#session-rationale",
+    "href": "index.html#session-rationale",
+    "title": "Session 5: Understanding Population and Contextual Variation",
+    "section": "",
+    "text": "People live in households, attend schools, and live in neighbourhoods and regions. Their outcomes may therefore reflect both their own characteristics and the contexts they share. This session introduces how to keep those levels distinct and how multilevel analysis brings them together (Morgenstern 2008)."
+  },
+  {
+    "objectID": "index.html#learning-objectives",
+    "href": "index.html#learning-objectives",
+    "title": "Session 5: Understanding Population and Contextual Variation",
+    "section": "Learning objectives",
+    "text": "Learning objectives\nBy the end of this short session, you will be able to:\n\nexplain why observations from the same group may be more alike than observations from different groups;\ndistinguish individual-level, ecological-level, and contextual measures and inferences;\ninterpret the direction and scale of the intraclass correlation coefficient (ICC) and median odds ratio (MOR); and\nexplain what a multilevel model adds when data are clustered within schools, neighbourhoods, or regions."
+  },
+  {
+    "objectID": "index.html#hierarchical-data-structure",
+    "href": "index.html#hierarchical-data-structure",
+    "title": "Session 5: Understanding Population and Contextual Variation",
+    "section": "Hierarchical data structure",
+    "text": "Hierarchical data structure\n\n\n  Region\n  \n    \n      School A\n      ●●●●\n    \n    \n      School B\n      ●●●●\n    \n    \n      School C\n      ●●●●\n    \n  \n\n\nThe people provide individual information. The school and region provide shared contextual information."
+  },
+  {
+    "objectID": "index.html#session-structure",
+    "href": "index.html#session-structure",
+    "title": "Session 5: Understanding Population and Contextual Variation",
+    "section": "Session structure",
+    "text": "Session structure\n\n\n1. Introduction to multilevel thinking\nSee why context matters and what clustering means.\n\n\n2. Individual and ecological measures\nSeparate individual, ecological, and contextual questions.\n\n\n3. Measures of variation\nInterpret ICC and MOR without turning them into arbitrary thresholds.\n\n\n4. Multilevel models for clustered data\nConnect hierarchical data to multilevel analysis.\n\n\n\n\n\n\n\n\nScope of source material\n\n\n\nThe supplied material provides the session’s examples and conceptual structure. It introduces clustering but does not present ICC or MOR formulas. Activity 3 therefore gives only the concise interpretation required for this session."
+  },
+  {
+    "objectID": "activity-2.html",
+    "href": "activity-2.html",
+    "title": "Activity 2: Individual-level and ecological-level measures",
+    "section": "",
+    "text": "Learning question: At what level was each variable measured, and at what level is the conclusion intended to apply?"
+  },
+  {
+    "objectID": "activity-2.html#levels-of-measurement-and-inference",
+    "href": "activity-2.html#levels-of-measurement-and-inference",
+    "title": "Activity 2: Individual-level and ecological-level measures",
+    "section": "Levels of measurement and inference",
+    "text": "Levels of measurement and inference\nMorgenstern distinguishes three related questions using motorcycle helmets (Morgenstern 2008).\n\n\n\n\n\n\n\n\n\nQuestion\nExposure level\nOutcome level\nIntended inference\n\n\n\n\nDoes wearing a helmet affect a rider’s risk of motorcycle-related death?\nIndividual\nIndividual\nIndividual effect\n\n\nDo state helmet-use laws affect state motorcycle mortality rates?\nState\nState\nEcological effect\n\n\nDoes living under a state helmet-use law affect an individual rider’s risk?\nState\nIndividual\nContextual effect\n\n\n\n\n\n\n\n\n\nMeasures and effects\n\n\n\nAn ecological measure summarises a group, for example mean income or an asthma rate. A contextual exposure is also measured for a group or area, but it is linked to an individual outcome. The level of the variable and the level of the inference should always be stated."
+  },
+  {
+    "objectID": "activity-2.html#ecological-fallacy",
+    "href": "activity-2.html#ecological-fallacy",
+    "title": "Activity 2: Individual-level and ecological-level measures",
+    "section": "Ecological fallacy",
+    "text": "Ecological fallacy\nAn association between group averages or rates does not necessarily reproduce the association between individuals. The individual association may be smaller, larger, absent, or in the opposite direction.\n\nCountry gun ownership\nassociated with\nCountry homicide rate\ndoes not by itself identify\nan individual-level effect\n\nThis does not make group-level questions unimportant. Population policies, laws, and environments are genuinely group-level exposures. The mistake is to answer an individual question with group-level data, or to dismiss a group-level effect because it is not an individual effect."
+  },
+  {
+    "objectID": "activity-2.html#knowledge-check",
+    "href": "activity-2.html#knowledge-check",
+    "title": "Activity 2: Individual-level and ecological-level measures",
+    "section": "Knowledge check",
+    "text": "Knowledge check\nA study compares average income and asthma rates across regions. Which conclusion is supported directly?\n\n\nShow the answer\n\nThe study directly supports a region-level association between average income and regional asthma rates. It does not, by itself, estimate the association between one person’s income and that person’s asthma.\n\n\nContinue to Activity 3: Measures of variation →"
+  },
+  {
+    "objectID": "activity-4.html",
+    "href": "activity-4.html",
+    "title": "Activity 4: Multilevel modelling for clustered data",
+    "section": "",
+    "text": "Learning question: What does a multilevel model add when people are nested within schools, neighbourhoods, or regions?"
+  },
+  {
+    "objectID": "activity-4.html#rationale-for-multilevel-modelling",
+    "href": "activity-4.html#rationale-for-multilevel-modelling",
+    "title": "Activity 4: Multilevel modelling for clustered data",
+    "section": "Rationale for multilevel modelling",
+    "text": "Rationale for multilevel modelling\nA standard regression that ignores grouping treats observations as independent. A multilevel model represents the hierarchical structure explicitly. It allows people within the same cluster to share a cluster-level component while retaining their own individual characteristics (Morgenstern 2008).\n\nIndividual characteristicsfor example, individual income\nArea characteristicsfor example, neighbourhood poverty\n→\nMultilevel modelindividuals nested within groups\n→\nIndividual outcomewith within-group dependence represented"
+  },
+  {
+    "objectID": "activity-4.html#compositional-and-contextual-effects",
+    "href": "activity-4.html#compositional-and-contextual-effects",
+    "title": "Activity 4: Multilevel modelling for clustered data",
+    "section": "Compositional and contextual effects",
+    "text": "Compositional and contextual effects\n\n\nCompositional effect\nAn association between an individual-level factor and an individual outcome after accounting for relevant group- or area-level factors.\nExample from the source: individual income and individual health.\n\n\nContextual effect\nAn association between a group- or area-level factor and an individual outcome after accounting for relevant confounders.\nExample from the source: neighbourhood poverty and individual health.\n\n\nThe model can therefore ask whether areas still differ after accounting for who lives in them, whether a measured contextual characteristic is associated with individual outcomes, and whether the individual-level association varies across contexts.\n\n\n\n\n\n\nWhat multilevel modelling does not solve automatically\n\n\n\nA model can represent clustering and include variables from more than one level. It does not automatically remove confounding, within-group bias, group-level confounding, or effect modification by group. The variables must still match the hypothesis being tested."
+  },
+  {
+    "objectID": "activity-4.html#knowledge-check",
+    "href": "activity-4.html#knowledge-check",
+    "title": "Activity 4: Multilevel modelling for clustered data",
+    "section": "Knowledge check",
+    "text": "Knowledge check\nResearchers analyse pupils within schools. They include family income and school-level disadvantage in the same model. Which term is compositional and which is contextual?\n\n\nShow the answer\n\nFamily income is the individual-level, compositional term. School-level disadvantage is the contextual term. The outcome remains measured for each pupil.\n\n\nFinish with the Session 5 summary →"
+  }
+]
