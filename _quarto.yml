@@ -1,0 +1,46 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "index.qmd"
+    - "activity-1.qmd"
+    - "activity-2.qmd"
+    - "activity-3.qmd"
+    - "activity-4.qmd"
+    - "summary.qmd"
+
+website:
+  title: "Session 5 (AS)"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Overview
+      - href: summary.qmd
+        text: Summary
+  sidebar:
+    style: docked
+    contents:
+      - href: index.qmd
+        text: Session 5 overview
+      - section: Activities
+        contents:
+          - href: activity-1.qmd
+            text: "1 · Introduction to multilevel thinking"
+          - href: activity-2.qmd
+            text: "2 · Individual and ecological measures"
+          - href: activity-3.qmd
+            text: "3 · Measures of variation"
+          - href: activity-4.qmd
+            text: "4 · Multilevel models for clustered data"
+      - href: summary.qmd
+        text: Session summary
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+    css: styles.css
+    link-citations: true
+
+bibliography: references.bib
+reference-section-title: "Source"

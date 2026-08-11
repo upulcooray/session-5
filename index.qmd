@@ -1,0 +1,77 @@
+---
+title: "Session 5: Understanding Population and Contextual Variation"
+subtitle: "Individual measures, ecological measures, clustering, and multilevel thinking (AS)"
+---
+
+::: {.hero}
+## Session rationale
+
+People live in households, attend schools, and live in neighbourhoods and regions. Their outcomes may therefore reflect both their own characteristics and the contexts they share. This session introduces how to keep those levels distinct and how multilevel analysis brings them together [@morgenstern2008ecologic].
+:::
+
+## Learning objectives
+
+By the end of this short session, you will be able to:
+
+1. explain why observations from the same group may be more alike than observations from different groups;
+2. distinguish individual-level, ecological-level, and contextual measures and inferences;
+3. interpret the direction and scale of the intraclass correlation coefficient (ICC) and median odds ratio (MOR); and
+4. explain what a multilevel model adds when data are clustered within schools, neighbourhoods, or regions.
+
+## Hierarchical data structure
+
+::: {.level-visual role="img" aria-label="Individuals are nested within schools, and schools are nested within regions. Individual characteristics and shared context can both contribute to an individual outcome." tabindex="0"}
+```{=html}
+<div class="level-box region">
+  <span class="level-label">Region</span>
+  <div class="school-row">
+    <div class="level-box school">
+      <span class="level-label">School A</span>
+      <div class="people" aria-hidden="true"><span>●</span><span>●</span><span>●</span><span>●</span></div>
+    </div>
+    <div class="level-box school">
+      <span class="level-label">School B</span>
+      <div class="people" aria-hidden="true"><span>●</span><span>●</span><span>●</span><span>●</span></div>
+    </div>
+    <div class="level-box school">
+      <span class="level-label">School C</span>
+      <div class="people" aria-hidden="true"><span>●</span><span>●</span><span>●</span><span>●</span></div>
+    </div>
+  </div>
+</div>
+```
+
+<p class="visual-caption">The people provide individual information. The school and region provide shared contextual information.</p>
+:::
+
+## Session structure
+
+::: {.route-grid}
+::: {.route-card}
+### 1. Introduction to multilevel thinking
+
+See why context matters and what clustering means.
+:::
+
+::: {.route-card}
+### 2. Individual and ecological measures
+
+Separate individual, ecological, and contextual questions.
+:::
+
+::: {.route-card}
+### 3. Measures of variation
+
+Interpret ICC and MOR without turning them into arbitrary thresholds.
+:::
+
+::: {.route-card}
+### 4. Multilevel models for clustered data
+
+Connect hierarchical data to multilevel analysis.
+:::
+:::
+
+::: {.callout-note title="Scope of source material"}
+The supplied material provides the session's examples and conceptual structure. It introduces clustering but does not present ICC or MOR formulas. Activity 3 therefore gives only the concise interpretation required for this session.
+:::

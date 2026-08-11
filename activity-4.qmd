@@ -1,0 +1,64 @@
+---
+title: "Activity 4: Multilevel modelling for clustered data"
+subtitle: "Bring individual and contextual information into one analysis"
+---
+
+::: {.learning-question}
+**Learning question:** What does a multilevel model add when people are nested within schools, neighbourhoods, or regions?
+:::
+
+## Rationale for multilevel modelling
+
+A standard regression that ignores grouping treats observations as independent. A multilevel model represents the hierarchical structure explicitly. It allows people within the same cluster to share a cluster-level component while retaining their own individual characteristics [@morgenstern2008ecologic].
+
+::: {.model-map role="img" aria-label="Individual characteristics and area characteristics are entered at their own levels and linked to an individual outcome, while a shared cluster component represents residual similarity among people in the same area." tabindex="0"}
+```{=html}
+<div class="model-input person-input"><strong>Individual characteristics</strong><small>for example, individual income</small></div>
+<div class="model-input area-input"><strong>Area characteristics</strong><small>for example, neighbourhood poverty</small></div>
+<div class="model-arrow" aria-hidden="true">→</div>
+<div class="model-core"><strong>Multilevel model</strong><small>individuals nested within groups</small></div>
+<div class="model-arrow" aria-hidden="true">→</div>
+<div class="model-output"><strong>Individual outcome</strong><small>with within-group dependence represented</small></div>
+```
+:::
+
+## Compositional and contextual effects
+
+::: {.effect-grid}
+::: {.effect-card}
+### Compositional effect
+
+An association between an individual-level factor and an individual outcome after accounting for relevant group- or area-level factors.
+
+**Example from the source:** individual income and individual health.
+:::
+
+::: {.effect-card}
+### Contextual effect
+
+An association between a group- or area-level factor and an individual outcome after accounting for relevant confounders.
+
+**Example from the source:** neighbourhood poverty and individual health.
+:::
+:::
+
+The model can therefore ask whether areas still differ after accounting for who lives in them, whether a measured contextual characteristic is associated with individual outcomes, and whether the individual-level association varies across contexts.
+
+::: {.callout-important title="What multilevel modelling does not solve automatically"}
+A model can represent clustering and include variables from more than one level. It does not automatically remove confounding, within-group bias, group-level confounding, or effect modification by group. The variables must still match the hypothesis being tested.
+:::
+
+## Knowledge check
+
+Researchers analyse pupils within schools. They include family income and school-level disadvantage in the same model. Which term is compositional and which is contextual?
+
+<details>
+<summary>Show the answer</summary>
+
+Family income is the individual-level, compositional term. School-level disadvantage is the contextual term. The outcome remains measured for each pupil.
+
+</details>
+
+::: {.next-step}
+[Finish with the Session 5 summary →](summary.qmd)
+:::

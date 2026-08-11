@@ -1,0 +1,64 @@
+---
+title: "Activity 3: Measures of variation: ICC and MOR"
+subtitle: "What ICC and MOR say about differences between clusters"
+---
+
+::: {.learning-question}
+**Learning question:** How much does cluster membership contribute to variation in the outcome?
+:::
+
+Clustering involves two kinds of variation: people differ within areas, and areas differ from one another. ICC and MOR summarise the second pattern in different ways.
+
+::: {.measure-grid}
+::: {.measure-card}
+<span class="measure-name">ICC</span>
+
+### Intraclass correlation coefficient
+
+The ICC describes how much of the total variation is attributable to differences **between clusters** rather than differences **within clusters**.
+
+- **ICC = 0:** no variation is attributed to cluster membership.
+- **Larger ICC:** people in the same cluster are more alike, and clusters account for more of the total variation.
+
+Use the ICC to discuss the share of variation that lies between clusters. Do not turn it into a universal low, medium, or high threshold.
+:::
+
+::: {.measure-card}
+<span class="measure-name">MOR</span>
+
+### Median odds ratio
+
+For a binary outcome, the MOR expresses unexplained between-cluster variation on the familiar odds-ratio scale.
+
+- **MOR = 1:** no unexplained variation between clusters.
+- **Larger MOR:** the cluster a person belongs to has a stronger association with their odds of the outcome.
+
+The MOR compares two otherwise similar people from lower-risk and higher-risk clusters. It is a measure of variation, not the effect of a named area characteristic.
+:::
+:::
+
+## Comparison of ICC and MOR
+
+| Measure | Scale | Plain-language question |
+|---|---|---|
+| ICC | Proportion of total variation | How much of the variation lies between clusters? |
+| MOR | Odds-ratio scale | How large is the typical contrast between lower-risk and higher-risk clusters? |
+
+::: {.callout-warning title="Do not overinterpret"}
+Neither measure tells you why clusters differ. A non-zero ICC or an MOR above 1 is compatible with contextual causes, compositional differences between people, or both. Specific individual-level and area-level variables are needed to investigate those explanations.
+:::
+
+## Knowledge check
+
+After adding measured individual characteristics to a model, the MOR remains clearly above 1. What can you say?
+
+<details>
+<summary>Show the answer</summary>
+
+There is residual variation between clusters on the odds-ratio scale. You cannot conclude from the MOR alone which contextual factor causes that variation.
+
+</details>
+
+::: {.next-step}
+[Continue to Activity 4: Multilevel models for clustered data →](activity-4.qmd)
+:::

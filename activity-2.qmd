@@ -1,0 +1,53 @@
+---
+title: "Activity 2: Individual-level and ecological-level measures"
+subtitle: "Individual, ecological, and contextual questions are not interchangeable"
+---
+
+::: {.learning-question}
+**Learning question:** At what level was each variable measured, and at what level is the conclusion intended to apply?
+:::
+
+## Levels of measurement and inference
+
+Morgenstern distinguishes three related questions using motorcycle helmets [@morgenstern2008ecologic].
+
+| Question | Exposure level | Outcome level | Intended inference |
+|---|---|---|---|
+| Does wearing a helmet affect a rider's risk of motorcycle-related death? | Individual | Individual | **Individual effect** |
+| Do state helmet-use laws affect state motorcycle mortality rates? | State | State | **Ecological effect** |
+| Does living under a state helmet-use law affect an individual rider's risk? | State | Individual | **Contextual effect** |
+
+::: {.callout-note title="Measures and effects"}
+An ecological measure summarises a group, for example mean income or an asthma rate. A contextual exposure is also measured for a group or area, but it is linked to an individual outcome. The level of the variable and the level of the inference should always be stated.
+:::
+
+## Ecological fallacy
+
+An association between group averages or rates does not necessarily reproduce the association between individuals. The individual association may be smaller, larger, absent, or in the opposite direction.
+
+::: {.fallacy-flow role="img" aria-label="A group-level association between country gun ownership and country homicide rates cannot by itself establish an individual-level association between owning a gun and committing or experiencing homicide." tabindex="0"}
+```{=html}
+<div class="flow-node group">Country gun ownership</div>
+<div class="flow-arrow">associated with</div>
+<div class="flow-node group">Country homicide rate</div>
+<div class="flow-block">does not by itself identify</div>
+<div class="flow-node person">an individual-level effect</div>
+```
+:::
+
+This does not make group-level questions unimportant. Population policies, laws, and environments are genuinely group-level exposures. The mistake is to answer an individual question with group-level data, or to dismiss a group-level effect because it is not an individual effect.
+
+## Knowledge check
+
+A study compares average income and asthma rates across regions. Which conclusion is supported directly?
+
+<details>
+<summary>Show the answer</summary>
+
+The study directly supports a region-level association between average income and regional asthma rates. It does not, by itself, estimate the association between one person's income and that person's asthma.
+
+</details>
+
+::: {.next-step}
+[Continue to Activity 3: Measures of variation →](activity-3.qmd)
+:::

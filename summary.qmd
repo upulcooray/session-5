@@ -1,0 +1,31 @@
+---
+title: "Session 5 summary"
+subtitle: "Keep the level of the measure, model, and inference aligned"
+---
+
+## Key conclusions
+
+1. Health and disease are shaped by individual characteristics and the contexts people share.
+2. Clustering means that people from the same group tend to be more alike than people from different groups.
+3. Individual, ecological, and contextual effects answer different questions. A conclusion must match the level at which its variables were measured.
+4. A group-level association cannot be transferred automatically to individuals. This is the ecological fallacy, but it is not a reason to dismiss genuine population-level effects.
+5. ICC and MOR describe between-cluster variation. They do not identify its cause.
+6. Multilevel models represent hierarchical data and allow individual and area variables to be considered together.
+
+## Interpretation guide
+
+| If you see... | Ask... | Interpret cautiously as... |
+|---|---|---|
+| A group average or rate | Is the conclusion also about groups? | An ecological association |
+| A group exposure with an individual outcome | Were individual confounders considered? | A possible contextual association |
+| ICC above 0 | How much variation lies between clusters? | Evidence of clustering, not its explanation |
+| MOR above 1 | How large is the typical between-cluster contrast? | Residual cluster variation on the odds-ratio scale |
+| A multilevel model | Which variables belong to each level? | A model that represents hierarchy, not an automatic cure for bias |
+
+::: {.callout-tip title="Interpretation checklist"}
+For any clustered study, write down four things before interpreting the model: the individual unit, the cluster, the level of each exposure, and the level at which the conclusion will apply.
+:::
+
+## Scope of source material
+
+This session is a concise adaptation of the supplied ecological-studies material. The distinctions between individual, ecological, and contextual effects follow Morgenstern [@morgenstern2008ecologic].

@@ -1,0 +1,73 @@
+---
+title: "Activity 1: Introduction to multilevel thinking"
+subtitle: "Individuals are observed within shared contexts"
+---
+
+::: {.learning-question}
+**Learning question:** Why might people from the same school, neighbourhood, or region have more similar outcomes?
+:::
+
+## Individual and population levels
+
+An individual outcome is not necessarily explained by individual characteristics alone. People share services, policies, physical environments, social conditions, and other features of place. Multilevel analysis integrates individual and contextual factors measured at different levels [@morgenstern2008ecologic].
+
+```{=html}
+<div class="three-level-grid" role="group" aria-label="Three levels: individual characteristics, contextual characteristics, and an individual outcome.">
+  <div class="level-card individual">
+    <h3>Individual level</h3>
+    <p>Characteristics that differ between people, such as individual income.</p>
+  </div>
+  <div class="level-card context">
+    <h3>Contextual level</h3>
+    <p>Characteristics shared by a group or area, such as neighbourhood poverty.</p>
+  </div>
+  <div class="level-card outcome">
+    <h3>Individual outcome</h3>
+    <p>The health state or outcome recorded for each person.</p>
+  </div>
+</div>
+```
+
+## Clustered observations
+
+**Clustering** means that outcomes from people in the same group tend to resemble one another more than outcomes from people in different groups.
+
+```{=html}
+<div class="cluster-compare" role="img" aria-label="In weak clustering, outcomes are mixed within every area. In stronger clustering, people within each area have more similar outcomes and areas differ more clearly." tabindex="0">
+<div class="cluster-panel weak">
+  <h3>Weak clustering</h3>
+  <div class="mini-areas" aria-hidden="true">
+    <span>● ○ ● ○</span><span>○ ● ○ ●</span><span>● ○ ○ ●</span>
+  </div>
+  <p>Most areas contain a similar mixture.</p>
+</div>
+<div class="cluster-panel strong">
+  <h3>Stronger clustering</h3>
+  <div class="mini-areas" aria-hidden="true">
+    <span>● ● ● ○</span><span>● ● ● ●</span><span>○ ○ ○ ●</span>
+  </div>
+  <p>Outcomes are more alike within areas and differ more between areas.</p>
+</div>
+</div>
+```
+
+Clustering is not itself an explanation. It is a pattern that asks for an explanation. Shared context may matter, but groups may also differ because different kinds of people live or study in them.
+
+::: {.callout-important title="The multilevel question"}
+How much of the observed pattern reflects the characteristics of the people in each group, and how much reflects the context those people share?
+:::
+
+## Knowledge check
+
+Two pupils attend the same school. Name one characteristic that may differ between them and one feature they share because they attend the same school.
+
+<details>
+<summary>Show a possible answer</summary>
+
+Their home circumstances may differ. They share features of the school, such as its policies, resources, and local setting.
+
+</details>
+
+::: {.next-step}
+[Continue to Activity 2: Individual and ecological measures →](activity-2.qmd)
+:::
