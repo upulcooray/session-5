@@ -1,6 +1,6 @@
 ---
 title: "Session 5: Understanding Population and Contextual Variation"
-subtitle: "Individual measures, ecological measures, clustering, and multilevel thinking (AS)"
+subtitle: "Individual measures, ecological measures, clustering, and multilevel thinking"
 ---
 
 ::: {.hero}

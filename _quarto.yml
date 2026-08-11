@@ -10,7 +10,7 @@ project:
     - "summary.qmd"
 
 website:
-  title: "Session 5 (AS)"
+  title: "Session 5"
   navbar:
     left:
       - href: index.qmd
